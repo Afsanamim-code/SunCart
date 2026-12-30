@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Classic UV Sunglasses",
+    "brand": "SunShade",
+    "price": 45,
+    "rating": 4.8,
+    "stock": 25,
+    "description": "Premium UV protection sunglasses with a timeless design, perfect for sunny summer days.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800",
+    "category": "Accessories"
+  },
+  {
+    "id": 2,
+    "name": "Summer Floral Dress",
+    "brand": "SummerVibe",
+    "price": 65,
+    "rating": 4.9,
+    "stock": 18,
+    "description": "A lightweight and comfortable floral dress designed for beautiful summer outings.",
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800",
+    "category": "Fashion"
+  },
+  {
+    "id": 3,
+    "name": "Hydrating Face Serum",
+    "brand": "GlowCare",
+    "price": 35,
+    "rating": 4.7,
+    "stock": 30,
+    "description": "A refreshing hydrating serum that helps keep your skin feeling soft and moisturized.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800",
+    "category": "Skincare"
+  },
+  {
+    "id": 4,
+    "name": "Beach Summer Hat",
+    "brand": "Coastal",
+    "price": 28,
+    "rating": 4.6,
+    "stock": 20,
+    "description": "A stylish wide-brim summer hat for sunny outdoor adventures.",
+    "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=800",
+    "category": "Accessories"
+  },
+  {
+    "id": 5,
+    "name": "Fresh Summer Perfume",
+    "brand": "Aroma",
+    "price": 55,
+    "rating": 4.8,
+    "stock": 12,
+    "description": "A refreshing fragrance with a light and pleasant summer-inspired scent.",
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800",
+    "category": "Beauty"
+  },
+  {
+    "id": 6,
+    "name": "Casual Summer Shirt",
+    "brand": "SunWear",
+    "price": 40,
+    "rating": 4.5,
+    "stock": 22,
+    "description": "A comfortable casual shirt made for relaxed summer styling.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800",
+    "category": "Fashion"
+  }
+]
